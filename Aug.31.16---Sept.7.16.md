@@ -69,4 +69,3 @@ cartStepper.moveToPositionInMillimeters(0);
 }
 ```
 
-
