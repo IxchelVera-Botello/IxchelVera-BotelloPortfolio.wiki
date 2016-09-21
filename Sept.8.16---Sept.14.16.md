@@ -1,4 +1,4 @@
-Pneumatic Arm:
+##Pneumatic Arm
 The Pneumatic arm is a small machine, somewhat like a crane, that rotates to pick up a metal ball with an electromagnet from either a high or low tower and delivers it to the opposite tower.
 
 Video: [Pneumatic Arm ](https://www.youtube.com/watch?v=cfV6Y5jehSs&edit=vd&app=desktop)
