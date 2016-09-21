@@ -1,5 +1,8 @@
-Code MotionMachine:
- 
+##Motion Machine
+
+Video: [Motion Machine](https://m.youtube.com/watch?feature=youtu.be&v=_9xyMmOuDtU)
+
+Code: 
 ```c++
 include "SpeedyStepper.h"
 include "RCServo.h"
@@ -68,4 +71,4 @@ void moveRailDown() {
 cartStepper.moveToPositionInMillimeters(0);
 }
 ```
-[Motion Machine](https://m.youtube.com/watch?feature=youtu.be&v=_9xyMmOuDtU)
+
