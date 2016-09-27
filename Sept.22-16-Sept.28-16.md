@@ -1,4 +1,6 @@
-In UI:
+##Pneumatic Arm Dial
+The dial is part of the pneumatic arm. When you move the tick of the dial the pneumatic arm moves along with it.            
+Code:
 ```c++
 var wheelSize = 275;
 this.dial = new Speedometer(windowWidth*0.2 - wheelSize/2, windowHeight*.77 - wheelSize/2, wheelSize, wheelSize, this.armDialAction.bind(this), 0, 1, 135, 45);
