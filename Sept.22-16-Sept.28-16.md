@@ -1,6 +1,6 @@
 ##Pneumatic Arm Dial
 The dial is part of the pneumatic arm. When you move the tick of the dial the pneumatic arm moves along with it.            
-Code:
+Code: UI
 ```c++
 var wheelSize = 275;
 this.dial = new Speedometer(windowWidth*0.2 - wheelSize/2, windowHeight*.77 - wheelSize/2, wheelSize, wheelSize, this.armDialAction.bind(this), 0, 1, 135, 45);
@@ -16,9 +16,10 @@ ControlPanelPneumaticArm.prototype.armDialAction = function(armDialPosition) {
 	manager.change(PNEUMATICARM.master.values.stepperPosition, armDialPosition);
 	
 }
+```
 
-
-
+Code: Hardware
+```c++
 void loop() {
 	
 	// Input from UI dial goes from 135 to 405
@@ -35,7 +36,7 @@ void loop() {
 ```
 ##Motion Machine Slider
 The slider is part of the motion machine. When you move the slider the cart moves along with it.               
-Code:
+Code: UI
 ```c++
 //////////////////////// SLIDER FIXED IMPLEMENTATION ////////////////////////
   
@@ -71,4 +72,18 @@ ControlPanelMotionMachine.prototype.fixedChangePosition = function() {
 	console.log("fixedChangePositionButtonPress.");
 }
 
+```
+Code: Hardware
+```c++
+void loop() {
+  // put your main code here, to run repeatedly:
+  
+
+  if(stepperPosition.changed){
+    cartStepper.moveToPositionInMillimeters(stepperPosition.value);
+    stepperPosition.changed = false;
+  }
+  
+  armStepper.processMovement();
+}
 ```
