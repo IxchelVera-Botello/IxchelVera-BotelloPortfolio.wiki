@@ -29,4 +29,56 @@ I also put air into the tanks.
 ##9/16/2016
 I worked on the UI for the pneumatic arm.
 I added a home button.
-I had some difficulty with the code uploading to the hardware.
+I had some difficulty with the code uploading to the hardware, but Ian helped me with that.
+
+
+
+
+
+##9/19/16
+I made a Wiki page on Github, to upload code, pictures, videos,etc. 
+I started on the motion machine UI code and I set up all the buttons 
+to their corresponding function. During sixth period I was having problems with my documents, so I couldn’t save any of my work.
+
+##9/20/16
+I added a new function to turned off the stairs. I tested the code for the Motion Machine and it worked. I had some problems, but was able to get help from my peers in order to fix them. 
+I also helped my friends with any errors they got on their UI code.
+
+##9/22/16
+I combined my UI for the Pneumatic Arm and Motion Machine into one 
+sketch file. I also worked on a dial, so the arm moves along with it. 
+
+##9/23/16
+I was able to finish the dial but it was a little bit janky with the
+ Movement. I had to change it from SpeedyStepper to FlexyStepper. 
+The arm ended up moving smoothly with the dial.
+
+##9/26/16
+I included the console opening scene and the instructions scene into
+my UI. I attempted to print the value of the dial on the scene, however
+it was defined with 0 so changing it wasn’t doing anything. My 
+mentor told me that he would do more research on how to properly 
+do the dial value, so I decided to move onto the slider for the Motion
+Machine.
+##9/27/16
+I completely the Motion Machine slider code. I tested it and it 
+wasn’t running smoothly so I changed SpeedyStepper, to FlexyStepper
+which should make it run better, like the arm. When I tested out the code with the new changs the cart would stop in the middle, then continue on. My mentor believed it had to do with the hardware and not my code so I moved on to another task.
+##9/28/16
+I helped another student with their code, but for the majority of the day I worked on adding the admin button to my code.  I had some errors when adding the admin button, because I needed to add the BCSketch.
+
+
+##9/29/16
+I was able to fix the issue I had with the BCSketch, which allowed
+me to include the admin button with no errors. I also finished the 
+info button for the Motion Machine and Pneumatic Arm. At the end of the day I also got screenshots of the CAD Motion Machine and Pneumatic Arm. 
+
+##9/30/16 
+I tried to add the demo scene, to both my Motion Machine and Pneumatic Arm. In order to do that I had to make new functions in my sketch file.I cleaned up my UI, making little changes like which screen it transitions to when the home button is pressed.
+
+##10/3/16 
+I worked on the demo scene, implementing the code on the hardware
+and UI. I had to move some scenes to my control panel, because it 
+wouldn’t work when all of my scenes were in my sketch. I spent quite
+some time on trying to move everything to the correct spot, and I was finally
+able to complete the code for the demo, including the loading scene. I also helped another peer with their code and cleaning it up. At the end of the day I was put in a group and assigned an arcade game.
