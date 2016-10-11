@@ -80,5 +80,23 @@ I tried to add the demo scene, to both my Motion Machine and Pneumatic Arm. In o
 I worked on the demo scene, implementing the code on the hardware
 and UI. I had to move some scenes to my control panel, because it 
 wouldn’t work when all of my scenes were in my sketch. I spent quite
-some time on trying to move everything to the correct spot, and I was finally
-able to complete the code for the demo, including the loading scene. I also helped another peer with their code and cleaning it up. At the end of the day I was put in a group and assigned an arcade game.
+some time on trying to move everything to the correct spot, and  I also helped another peer with their code and cleaning it up. 
+
+##10/4/16
+I completed the code for the demo, including the loading scene.
+At the end of the day I was put in a group and assigned an arcade game.
+
+##10/5/16
+I left for San Francisco
+
+##10/6/16
+The first place I visited was Autodesk. There we had a mini tour on the different products they have helped develop with their software Fusion. At Autodesk I also did a workshop where I used their software to make a chair. I then went to the Exploratorium and interacted with the different exhibits. I noticed that many of the models were implemented into the Carousel of Physics and the Arcade of Physics. At the very end of the day I went to the Golden Gate Bridge visiting center. I was actually able to walk on the Golden Gate Bridge.
+
+##10/7/16
+On Friday I went to the Walt Disney Family Museum. There I went on a tour and came up with ideas on rides and how to make animation better. Then I made an animation with my friends about a penguin falling into the water. I then went to AstroStudios where they showed us most of the products they have designed from sportswear to headphones. We then had a tour of the building and afterwards went to the park. I really liked SAP International, they have the third world's largest software manufacturing. I thought the tour guide was very interesting. Even though it seemed like he didn't know how to answer most of the questions, he seemed like he really loved working there.
+computer history museum
+
+##10/8/16
+san francisco modern art museum
+musee mechanique
+blue angel
