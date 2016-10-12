@@ -93,10 +93,13 @@ I left for San Francisco
 The first place I visited was Autodesk. There we had a mini tour on the different products they have helped develop with their software Fusion. At Autodesk I also did a workshop where I used their software to make a chair. I then went to the Exploratorium and interacted with the different exhibits. I noticed that many of the models were implemented into the Carousel of Physics and the Arcade of Physics. At the very end of the day I went to the Golden Gate Bridge visiting center. I was actually able to walk on the Golden Gate Bridge.
 
 ##10/7/16
-On Friday I went to the Walt Disney Family Museum. There I went on a tour and came up with ideas on rides and how to make animation better. Then I made an animation with my friends about a penguin falling into the water. I then went to AstroStudios where they showed us most of the products they have designed from sportswear to headphones. We then had a tour of the building and afterwards went to the park. I really liked SAP International, they have the third world's largest software manufacturing. I thought the tour guide was very interesting. Even though it seemed like he didn't know how to answer most of the questions, he seemed like he really loved working there.
-computer history museum
+On Friday I went to the Walt Disney Family Museum. There I went on a tour and came up with ideas on rides and how to make animation better. Then I made an animation with my friends about a penguin falling into the water. I then went to AstroStudios where they showed us most of the products they have designed from sportswear to headphones. We then had a tour of the building and afterwards went to the park. I really liked SAP International, they have the third world's largest software manufacturing. I thought the tour guide was very interesting. Even though it seemed like he didn't know how to answer most of the questions, he seemed like he really loved working there. At the very end of the day I went to the Computer History Museum. There I was able to walk around and look at the different machines that eventually led to the modern computer and calculator. I also spent quite some time in the Computer History Museum.
 
 ##10/8/16
-san francisco modern art museum
-musee mechanique
-blue angel
+The first place I visited was the San Francisco Museum of Modern Art. I was able to walk around there and see the various displays and exhibits. My favorite part was the room with the metal ball and the strobe lights which made it look like it was melting. I then went to the Musee Mechanique where they had old arcade games that functioned with quarters. At the Musee Mechanique I saw the Blue Angels perform. I was able to get many souvenir pennies from the Musee Mechanique which made me very happy.
+
+##10/10/16
+I helped other students with their code and worked on my Student Logs. I also began looking at the files for Console 14. I partly learned on how to connect the tablet to the console. At the end of the day only one tablet was set up for Console 14.
+
+##10/11/16
+I worked on my Student Logs and my portfolio. I also began to identify the problems with the code for Console 14. I was not able to see which parts of Console 14 worked because there was a problem with the tablet connecting to the console.
