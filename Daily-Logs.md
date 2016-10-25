@@ -103,3 +103,24 @@ I helped other students with their code and worked on my Student Logs. I also be
 
 ##10/11/16
 I worked on my Student Logs and my portfolio. I also began to identify the problems with the code for Console 14. I was not able to see which parts of Console 14 worked because there was a problem with the tablet connecting to the console.
+
+##10/13/16
+With my group we decided to take out the Rings part of the machine to look at the hardware. Not everything was connected which is why the code wasn’t uploading correctly. When we connected all the pins to the correct place, we uploaded the code again. We also decided to rename some of the variables because the old ones didn’t make sense. .
+
+##10/14/16
+Today we worked on the homing functions for both the red and blue rings. We also worked on sliding the blue ring closer to the red ring so the LEDs light up; we also fixed the microstepping on the blue ring. We also worked on the red ring so it spins 90 degrees from home to turn off the LEDs. 
+
+##10/17/16
+We finalized the code for the Rings and it all worked properly. We moved on to the SpinnyLifter code. The code for the SpinnyLifter only had a homing call, so we tried to work off that but the code wouldn’t upload for some reason. After some time we found out the the port for the SpinnyLifter overlapped with the port for the Rings. We also found that there was a mysterious movement going on with the Rings.
+
+##10/18/16
+Today we tried to figure out why the code wasn’t matching the movements the console was doing. I wasn’t there when my group figured out what was wrong because I got really sick and went home early.
+
+##10/20/16
+We spent the entire day trying to figure out what was wrong with AMIB3. We pushed to github all the code we worked on because they were going to wipe our tablets to make sure we had the correct version of Arduino. We also looked at other consoles that used two AMIB to compare our codes, but couldn’t really find a difference.
+
+##10/21/16
+Today we spent most of the day trying to figure out what was wrong with AMIB3 because of the slaveManager. We eventually moved on to other pieces of code and began troubleshooting. I also got all the files onto the master tablet to set it up for the open house. During six period we took a break from programming and helped set up all the consoles for the open house. We also cleaned most of the consoles and organized them so they could look aesthetically pleasing. Mr.Stewart was able to figure out what was wrong with AMIB3, it was only one line of code.
+
+##10/24/16
+Today we split the group up in two. One group is working on the hardware code and the other group (which I am in) is working on the UI. I worked on the UI for the Rings and positioned the icons differently so they align with the rings on the console. I also added a label to the slider for the blue ring. I changed the text and color of the text for the UI.
