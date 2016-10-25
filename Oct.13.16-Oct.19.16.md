@@ -1,4 +1,5 @@
 ##Rings
+There are two rings to this part of the game, one red and one blue. The red ring rotates and the blue ring has a light sculpture and moves up and down. When the two rings are close together and are parallel the LEDs light up. The farther apart they are the dimmer the lights get. When the two rings are perpendicular the LEDs turn off.                      
 Code Hardware:
 ```c++
 #include "states.h"
