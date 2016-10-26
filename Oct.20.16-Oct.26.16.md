@@ -1,4 +1,3 @@
-Add code for spinnylifter and UI code for the Rings
 ##Spinny Lifter
 The spinny lifter is a mechanism that has multiple arms that rotate in order to get the marble to the top of the machine.   
 
